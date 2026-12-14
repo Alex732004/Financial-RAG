@@ -1,6 +1,5 @@
 # FinAgent RAG
 
-
 A standalone C++20 financial-research project. The tools fetch SEC submissions
 metadata, select up to three recent 10-K filings, and download their original
 HTML with a source manifest. An offline HTML parser extracts ordered text and
